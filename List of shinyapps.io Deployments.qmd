@@ -1,0 +1,32 @@
+---
+title: "List of Deployments"
+author: "Dan Swart"
+format: html
+---
+
+AS OF 2026-05-16:
+
+Id 	Name 	Status
+17367916 	schertz-transparency-rag-demo 	    Sleeping
+https://danswart.shinyapps.io/schertz-transparency-rag-demo/
+
+
+17171172 	schertz-council-docs-phase-2      	Sleeping
+https://danswart.shinyapps.io/schertz-council-docs-phase-2/
+
+
+17146854 	schertz-council-docs                Sleeping
+https://danswart.shinyapps.io/schertz-council-docs/
+
+
+16260306 	build_a_bond_shiny_app            	Archived
+https://danswart.shinyapps.io/build_a_bond_shiny_app/
+
+
+
+10515918 	price-hikes-discounts-calculator  	Archived
+https://danswart.shinyapps.io/price-hikes-discounts-calculator/
+
+
+
+
